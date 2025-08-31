@@ -1,0 +1,17 @@
+sendrun = false;
+sendinteract = false;
+sendattack = false;
+sendup = false;
+senddown = false;
+sendleft = false;
+sendright = false;
+key_up = false;
+key_down = false;
+key_left = false;
+key_right = false;
+key_run = false;
+key_attack = false;
+key_attacked = false;
+key_interact = false;
+runheld = false;
+attackheld = false;

@@ -1,0 +1,1 @@
+draw_sprite(spr_buttonattack,0,x,y)

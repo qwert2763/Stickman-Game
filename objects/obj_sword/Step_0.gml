@@ -1,0 +1,1 @@
+if place_meeting(x,y,obj_stickman) then instance_destroy();

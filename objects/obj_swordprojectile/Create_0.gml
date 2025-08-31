@@ -1,0 +1,1 @@
+swordfacing = obj_stickman.facing;

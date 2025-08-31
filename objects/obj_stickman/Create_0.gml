@@ -1,0 +1,14 @@
+hsp = 0;
+vsp = 0;
+movehsp = 0;
+movevsp = 0;
+running = false;
+attacking = false;
+hassword = false;
+facing = "down";
+damage = 6;
+iframes = 0;
+iframesflash = 4;
+punchtime = 0;
+punchcooldown = 0;
+punchready = true

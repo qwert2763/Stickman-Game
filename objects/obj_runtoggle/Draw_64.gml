@@ -1,0 +1,1 @@
+draw_sprite(currentsprite,0,x,y)
